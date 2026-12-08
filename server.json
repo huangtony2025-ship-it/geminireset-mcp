@@ -1,9 +1,15 @@
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@modelcontextprotocol/sdk@latest/schema.json",
-  "name": "geminireset-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.huangtony2025-ship-it/geminireset-mcp",
   "title": "GeminiReset",
   "description": "Read-only MCP server for GeminiReset (geminireset.net): current Gemini quota reset status, verified reset history with source links, and published interval forecast estimates. Free, no API key.",
   "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/huangtony2025-ship-it/geminireset-mcp",
+    "source": "github"
+  },
+  "license": "MIT",
+  "homepage": "https://www.geminireset.net/",
   "remotes": [
     {
       "type": "streamable-http",
@@ -14,8 +20,5 @@
     { "name": "get_reset_status" },
     { "name": "get_reset_history" },
     { "name": "get_reset_forecast" }
-  ],
-  "license": "MIT",
-  "homepage": "https://www.geminireset.net/",
-  "attribution": "Data source: GeminiReset (https://www.geminireset.net/)"
+  ]
 }
